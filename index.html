@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1628">
+<meta name="description" content="Convert and download media you own or are authorized to use.">
+<title>YT-MP3 — Media Converter</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1628;--panel:#192a49;--panel2:#121f35;--blue:#078bd1;--text:#a6afbf;--white:#f4f7fc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Arial,Helvetica,sans-serif}
+a{color:var(--blue);text-decoration:none}.nav{min-height:68px;border-bottom:1px solid #263550;display:flex;align-items:center;justify-content:space-between;padding:0 max(22px,calc((100% - 1120px)/2));gap:20px}.navlinks{display:flex;gap:24px;align-items:center}.nav a{color:var(--text);font-size:17px}.nav a.active{color:var(--blue)}.navright{display:flex;align-items:center;gap:24px}.language{background:transparent;color:var(--text);border:0;font:inherit}.moon{border:0;background:transparent;color:var(--text);font-size:25px;cursor:pointer}
+main{max-width:1120px;margin:auto;padding:52px 22px 80px}.brand{text-align:center;margin:0 auto 34px;font-size:clamp(48px,8vw,76px);font-weight:900;letter-spacing:-5px;line-height:1.1;font-style:italic;color:#aab3c3}.brand span{color:var(--blue)}
+.converter{background:var(--panel);border-radius:13px;overflow:hidden}.converter-inner{padding:24px}.converter h1{font-size:25px;color:var(--blue);margin:0 0 24px}.inputrow{display:flex;min-height:66px;border:2px solid var(--blue);border-radius:12px;overflow:hidden;background:#263d63}.inputrow input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:white;font-size:23px;padding:14px 20px}.inputrow input::placeholder{color:#8190aa}.inputrow button{background:var(--blue);border:0;color:white;padding:0 28px;font-size:21px;cursor:pointer}.inputrow button:hover{background:#087dbb}.formats{display:flex;background:var(--panel2)}.format{border:0;border-right:1px solid #1d2c47;background:transparent;color:white;font-size:23px;font-weight:bold;font-style:italic;padding:15px 31px;cursor:pointer}.format.selected{background:#263e65}.status{display:none;margin:18px 24px 22px;padding:12px 15px;border-radius:8px;background:#10213a;color:#c5d2e7}.status.show{display:block}
+.divider{width:78px;height:10px;border-radius:9px;background:#1c3155;margin:46px auto}.content h2{font-size:40px;font-weight:300;text-align:center;margin:0 0 24px;color:#aab3c3}.content p,.content li{font-size:19px;line-height:1.9}.content h3{font-size:27px;color:#aab3c3;margin:48px 0 18px}.content ol{padding-left:42px}.content li{padding-left:0;margin:12px 0}.content li::marker{color:var(--blue)}
+footer{border-top:1px solid #263550;padding:28px 22px;text-align:center;color:#78869e}.light{--bg:#f4f7fc;--panel:#e4ebf6;--panel2:#dce5f2;--text:#4a5870;--white:#17243a;color-scheme:light}.light .brand,.light .content h2,.light .content h3{color:#53627b}.light .inputrow{background:#d2deef}.light .inputrow input{color:#17243a}
+@media(max-width:620px){.nav{padding:12px 18px;flex-wrap:wrap}.navlinks{gap:17px}.navright{gap:14px}.nav a{font-size:15px}main{padding:48px 16px 60px}.converter-inner{padding:19px}.converter h1{font-size:21px}.inputrow{min-height:58px}.inputrow input{font-size:18px;padding:12px}.inputrow button{font-size:17px;padding:0 17px}.format{font-size:20px;padding:13px 27px}.content h2{font-size:31px}.content p,.content li{font-size:17px}.content h3{font-size:23px}}
+</style>
+</head>
+<body>
+<header class="nav">
+ <nav class="navlinks" aria-label="Main navigation"><a class="active" href="#home">Home</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+ <div class="navright"><label for="language" class="sr-only">Language</label><select class="language" id="language" aria-label="Language"><option value="en">◎ English</option><option value="el">◎ Ελληνικά</option></select><button class="moon" id="theme" aria-label="Toggle theme">☾</button></div>
+</header>
+<main id="home">
+ <div class="brand" aria-label="YT MP3"><span>YT</span>MP3</div>
+ <section class="converter" aria-label="Media converter">
+  <div class="converter-inner">
+   <h1 id="prompt">Search keyword or paste a media link</h1>
+   <div class="inputrow"><input id="mediaUrl" type="url" placeholder="Paste link here..." aria-label="Media URL"><button id="convert">Convert</button></div>
+  </div>
+  <div class="formats" role="group" aria-label="Output format"><button class="format selected" data-format="mp3">mp3</button><button class="format" data-format="mp4">mp4</button></div>
+  <div class="status" id="status" role="status" aria-live="polite"></div>
+ </section>
+ <div class="divider"></div>
+ <section class="content">
+  <h2 id="introTitle">YT-MP3 Media Converter</h2>
+  <p id="intro">With <a href="#home">YT-MP3</a>, you can prepare audio and video files in your browser without installing additional software. Use media that you own or are authorized to download. The simple interface brings together the tools you need from any device.</p>
+  <h3 id="howTitle">How to use the converter</h3>
+  <ol id="steps"><li>Choose a media file or provide a direct link to a source that permits downloading.</li><li>Select <strong>MP3</strong> for audio or <strong>MP4</strong> for video.</li><li>Click <strong>Convert</strong>. The conversion service will prepare your file when a supported backend is connected.</li></ol>
+  <h3 id="whyTitle">Why choose YT-MP3?</h3>
+  <p>A clean, responsive interface designed for phones, tablets and desktop computers. No account is needed to use this front-end demo.</p>
+  <h3 id="faq">Frequently asked questions</h3>
+  <p><strong>Is the converter free?</strong><br>The website interface is free to use.</p>
+  <p><strong>Can I download any YouTube video?</strong><br>Only download content when you have permission and the source allows it. This page does not bypass platform restrictions.</p>
+  <h3 id="contact">Contact</h3>
+  <p>For questions or support, add your project contact email here.</p>
+ </section>
+</main>
+<footer>© <span id="year"></span> YT-MP3 · Use content responsibly.</footer>
+<script>
+const statusBox=document.getElementById('status');let format='mp3';
+document.querySelectorAll('.format').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.format').forEach(x=>x.classList.remove('selected'));button.classList.add('selected');format=button.dataset.format;}));
+document.getElementById('convert').addEventListener('click',()=>{const value=document.getElementById('mediaUrl').value.trim();statusBox.classList.add('show');if(!value){statusBox.textContent='Please paste a supported media link first.';return;}try{const url=new URL(value);if(/(^|\.)youtube\.com$|(^|\.)youtu\.be$/i.test(url.hostname)){statusBox.textContent='YouTube downloads are not enabled. Use a source that explicitly permits downloading or connect an authorized media provider.';return;}statusBox.textContent='Link received. A server-side conversion service for authorized sources must be connected before downloads can start.';}catch{statusBox.textContent='Please enter a valid URL.';}});
+document.getElementById('theme').addEventListener('click',()=>document.body.classList.toggle('light'));
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('language').addEventListener('change',e=>{if(e.target.value==='el'){document.documentElement.lang='el';document.getElementById('prompt').textContent='Αναζήτησε ή επικόλλησε σύνδεσμο πολυμέσων';document.getElementById('mediaUrl').placeholder='Επικόλλησε σύνδεσμο εδώ...';document.getElementById('convert').textContent='Μετατροπή';document.getElementById('introTitle').textContent='Μετατροπέας πολυμέσων YT-MP3';document.getElementById('intro').innerHTML='Με το <a href="#home">YT-MP3</a>, μπορείς να προετοιμάσεις αρχεία ήχου και βίντεο από τον browser σου. Χρησιμοποίησε περιεχόμενο που σου ανήκει ή για το οποίο έχεις άδεια λήψης.';document.getElementById('howTitle').textContent='Πώς χρησιμοποιείς τον μετατροπέα';document.getElementById('steps').innerHTML='<li>Επίλεξε αρχείο πολυμέσων ή σύνδεσμο από πηγή που επιτρέπει τη λήψη.</li><li>Επίλεξε <strong>MP3</strong> για ήχο ή <strong>MP4</strong> για βίντεο.</li><li>Πάτησε <strong>Μετατροπή</strong>. Απαιτείται σύνδεση με κατάλληλη υπηρεσία server.</li>';document.getElementById('whyTitle').textContent='Γιατί να επιλέξεις το YT-MP3;';document.getElementById('faq').textContent='Συχνές ερωτήσεις';document.getElementById('contact').textContent='Επικοινωνία';}else{location.reload();}});
+</script>
+</body></html>
