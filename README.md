@@ -1,18 +1,22 @@
 # YT-MP3
 
-Responsive, dark-themed media-converter landing page.
+Ιστότοπος μετατροπής πολυμέσων με προσαρμοσμένη εμφάνιση για κινητά, tablet και υπολογιστές.
 
-## Preview locally
+## Προβολή τοπικά
 
-Open `index.html` in a browser.
+Άνοιξε το αρχείο `index.html` σε έναν σύγχρονο φυλλομετρητή.
 
-## Publish with GitHub Pages
+## Δημοσίευση μέσω GitHub Pages
 
-1. Open the repository **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select branch **main** and folder **/(root)**, then save.
-4. Wait for GitHub Pages to publish the site.
+1. Άνοιξε το αποθετήριο και πήγαινε στις **Settings → Pages**.
+2. Στην ενότητα **Build and deployment**, επίλεξε **Deploy from a branch**.
+3. Επίλεξε τον κλάδο **main** και τον φάκελο **/(root)**.
+4. Πάτησε **Save** και περίμενε να ολοκληρωθεί η δημοσίευση.
 
-## Conversion status
+## Τρέχουσα λειτουργικότητα
 
-The current commit contains the responsive front-end and its MP3/MP4 selector. It does **not** include a conversion backend. The form deliberately does not download YouTube videos or bypass source restrictions. To enable downloads, connect a server-side provider that explicitly permits downloading and processing the supplied media, and verify that users have the necessary rights.
+Η αρχική σελίδα περιλαμβάνει το περιβάλλον του μετατροπέα, επιλογή MP3/MP4, προσαρμογή για κινητά και υπολογιστές και εναλλαγή φωτεινής/σκούρας εμφάνισης.
+
+**Σημαντικό:** Η φόρμα δεν πραγματοποιεί αυτή τη στιγμή λήψη ή μετατροπή βίντεο από το YouTube. Το GitHub Pages φιλοξενεί στατικά αρχεία και δεν εκτελεί από μόνο του εργασίες μετατροπής στον διακομιστή. Η λήψη περιεχομένου από το YouTube πρέπει να γίνεται μόνο μέσω μεθόδων και πηγών που επιτρέπονται από τους όρους της υπηρεσίας και τα δικαιώματα του περιεχομένου.
+
+Για μετατροπή αρχείων που διαθέτεις νόμιμα, μπορεί να προστεθεί επεξεργασία μέσα στον φυλλομετρητή, χωρίς δικό σου VPS ή βάση δεδομένων.
