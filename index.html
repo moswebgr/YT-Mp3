@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="el">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b1628">
-<meta name="description" content="Convert and download media you own or are authorized to use.">
-<title>YT-MP3 — Media Converter</title>
+<meta name="description" content="Μετατροπέας πολυμέσων YT-MP3 για αρχεία που έχετε δικαίωμα να χρησιμοποιείτε.">
+<title>YT-MP3 — Μετατροπέας πολυμέσων</title>
 <style>
 :root{color-scheme:dark;--bg:#0b1628;--panel:#192a49;--panel2:#121f35;--blue:#078bd1;--text:#a6afbf;--white:#f4f7fc}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Arial,Helvetica,sans-serif}
@@ -19,41 +19,40 @@ footer{border-top:1px solid #263550;padding:28px 22px;text-align:center;color:#7
 </head>
 <body>
 <header class="nav">
- <nav class="navlinks" aria-label="Main navigation"><a class="active" href="#home">Home</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
- <div class="navright"><label for="language" class="sr-only">Language</label><select class="language" id="language" aria-label="Language"><option value="en">◎ English</option><option value="el">◎ Ελληνικά</option></select><button class="moon" id="theme" aria-label="Toggle theme">☾</button></div>
+ <nav class="navlinks" aria-label="Κύρια πλοήγηση"><a class="active" href="#home">Αρχική</a><a href="#faq">Συχνές ερωτήσεις</a><a href="#contact">Επικοινωνία</a></nav>
+ <div class="navright"><span class="language">◎ Ελληνικά</span><button class="moon" id="theme" aria-label="Αλλαγή εμφάνισης">☾</button></div>
 </header>
 <main id="home">
  <div class="brand" aria-label="YT MP3"><span>YT</span>MP3</div>
- <section class="converter" aria-label="Media converter">
+ <section class="converter" aria-label="Μετατροπέας πολυμέσων">
   <div class="converter-inner">
-   <h1 id="prompt">Search keyword or paste a media link</h1>
-   <div class="inputrow"><input id="mediaUrl" type="url" placeholder="Paste link here..." aria-label="Media URL"><button id="convert">Convert</button></div>
+   <h1 id="prompt">Αναζήτησε ή επικόλλησε σύνδεσμο YouTube</h1>
+   <div class="inputrow"><input id="mediaUrl" type="url" placeholder="Επικόλλησε τον σύνδεσμο εδώ..." aria-label="Σύνδεσμος πολυμέσων"><button id="convert">Μετατροπή</button></div>
   </div>
-  <div class="formats" role="group" aria-label="Output format"><button class="format selected" data-format="mp3">mp3</button><button class="format" data-format="mp4">mp4</button></div>
+  <div class="formats" role="group" aria-label="Μορφή αρχείου"><button class="format selected" data-format="mp3">mp3</button><button class="format" data-format="mp4">mp4</button></div>
   <div class="status" id="status" role="status" aria-live="polite"></div>
  </section>
  <div class="divider"></div>
  <section class="content">
-  <h2 id="introTitle">YT-MP3 Media Converter</h2>
-  <p id="intro">With <a href="#home">YT-MP3</a>, you can prepare audio and video files in your browser without installing additional software. Use media that you own or are authorized to download. The simple interface brings together the tools you need from any device.</p>
-  <h3 id="howTitle">How to use the converter</h3>
-  <ol id="steps"><li>Choose a media file or provide a direct link to a source that permits downloading.</li><li>Select <strong>MP3</strong> for audio or <strong>MP4</strong> for video.</li><li>Click <strong>Convert</strong>. The conversion service will prepare your file when a supported backend is connected.</li></ol>
-  <h3 id="whyTitle">Why choose YT-MP3?</h3>
-  <p>A clean, responsive interface designed for phones, tablets and desktop computers. No account is needed to use this front-end demo.</p>
-  <h3 id="faq">Frequently asked questions</h3>
-  <p><strong>Is the converter free?</strong><br>The website interface is free to use.</p>
-  <p><strong>Can I download any YouTube video?</strong><br>Only download content when you have permission and the source allows it. This page does not bypass platform restrictions.</p>
+  <h2 id="introTitle">Μετατροπέας YouTube σε MP3</h2>
+  <p id="intro">Με το <a href="#home">YT-MP3</a> έχεις ένα απλό περιβάλλον για την προετοιμασία αρχείων ήχου και βίντεο. Χρησιμοποίησε μόνο αρχεία και περιεχόμενο που σου ανήκουν ή για τα οποία διαθέτεις άδεια λήψης και μετατροπής.</p>
+  <h3 id="howTitle">Πώς χρησιμοποιείς τον μετατροπέα</h3>
+  <ol id="steps"><li>Επίλεξε αρχείο ή δώσε σύνδεσμο από πηγή που επιτρέπει ρητά τη λήψη.</li><li>Επίλεξε <strong>MP3</strong> για ήχο ή <strong>MP4</strong> για βίντεο.</li><li>Πάτησε <strong>Μετατροπή</strong> για να ξεκινήσει η επεξεργασία, εφόσον υποστηρίζεται η συγκεκριμένη πηγή.</li></ol>
+  <h3 id="whyTitle">Γιατί να επιλέξεις το YT-MP3;</h3>
+  <p>Ένα καθαρό περιβάλλον, προσαρμοσμένο σε κινητά, tablet και υπολογιστές. Δεν απαιτείται λογαριασμός για την περιήγηση στον ιστότοπο.</p>
+  <h3 id="faq">Συχνές ερωτήσεις</h3>
+  <p><strong>Είναι δωρεάν;</strong><br>Η χρήση του ιστοτόπου είναι δωρεάν.</p>
+  <p><strong>Μπορώ να κατεβάσω οποιοδήποτε βίντεο από το YouTube;</strong><br>Μόνο όταν έχεις σχετική άδεια και η πηγή επιτρέπει τη λήψη. Ο ιστότοπος δεν παρακάμπτει περιορισμούς της πλατφόρμας.</p>
   <h3 id="contact">Contact</h3>
-  <p>For questions or support, add your project contact email here.</p>
+  <p>Για ερωτήσεις ή υποστήριξη, πρόσθεσε εδώ τη διεύθυνση email επικοινωνίας του έργου.</p>
  </section>
 </main>
-<footer>© <span id="year"></span> YT-MP3 · Use content responsibly.</footer>
+<footer>© <span id="year"></span> YT-MP3 · Χρησιμοποίησε υπεύθυνα το περιεχόμενο.</footer>
 <script>
 const statusBox=document.getElementById('status');let format='mp3';
 document.querySelectorAll('.format').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.format').forEach(x=>x.classList.remove('selected'));button.classList.add('selected');format=button.dataset.format;}));
-document.getElementById('convert').addEventListener('click',()=>{const value=document.getElementById('mediaUrl').value.trim();statusBox.classList.add('show');if(!value){statusBox.textContent='Please paste a supported media link first.';return;}try{const url=new URL(value);if(/(^|\.)youtube\.com$|(^|\.)youtu\.be$/i.test(url.hostname)){statusBox.textContent='YouTube downloads are not enabled. Use a source that explicitly permits downloading or connect an authorized media provider.';return;}statusBox.textContent='Link received. A server-side conversion service for authorized sources must be connected before downloads can start.';}catch{statusBox.textContent='Please enter a valid URL.';}});
+document.getElementById('convert').addEventListener('click',()=>{const value=document.getElementById('mediaUrl').value.trim();statusBox.classList.add('show');if(!value){statusBox.textContent='Επικόλλησε πρώτα έναν υποστηριζόμενο σύνδεσμο.';return;}try{const url=new URL(value);if(/(^|\.)youtube\.com$|(^|\.)youtu\.be$/i.test(url.hostname)){statusBox.textContent='Η απευθείας λήψη από το YouTube δεν είναι ενεργοποιημένη. Χρησιμοποίησε πηγή που επιτρέπει ρητά τη λήψη.';return;}statusBox.textContent='Ο σύνδεσμος καταχωρίστηκε. Για λήψη απαιτείται συμβατή υπηρεσία μετατροπής για εξουσιοδοτημένες πηγές.';}catch{statusBox.textContent='Πληκτρολόγησε έναν έγκυρο σύνδεσμο.';}});
 document.getElementById('theme').addEventListener('click',()=>document.body.classList.toggle('light'));
 document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('language').addEventListener('change',e=>{if(e.target.value==='el'){document.documentElement.lang='el';document.getElementById('prompt').textContent='Αναζήτησε ή επικόλλησε σύνδεσμο πολυμέσων';document.getElementById('mediaUrl').placeholder='Επικόλλησε σύνδεσμο εδώ...';document.getElementById('convert').textContent='Μετατροπή';document.getElementById('introTitle').textContent='Μετατροπέας πολυμέσων YT-MP3';document.getElementById('intro').innerHTML='Με το <a href="#home">YT-MP3</a>, μπορείς να προετοιμάσεις αρχεία ήχου και βίντεο από τον browser σου. Χρησιμοποίησε περιεχόμενο που σου ανήκει ή για το οποίο έχεις άδεια λήψης.';document.getElementById('howTitle').textContent='Πώς χρησιμοποιείς τον μετατροπέα';document.getElementById('steps').innerHTML='<li>Επίλεξε αρχείο πολυμέσων ή σύνδεσμο από πηγή που επιτρέπει τη λήψη.</li><li>Επίλεξε <strong>MP3</strong> για ήχο ή <strong>MP4</strong> για βίντεο.</li><li>Πάτησε <strong>Μετατροπή</strong>. Απαιτείται σύνδεση με κατάλληλη υπηρεσία server.</li>';document.getElementById('whyTitle').textContent='Γιατί να επιλέξεις το YT-MP3;';document.getElementById('faq').textContent='Συχνές ερωτήσεις';document.getElementById('contact').textContent='Επικοινωνία';}else{location.reload();}});
 </script>
 </body></html>
